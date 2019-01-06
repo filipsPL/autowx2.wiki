@@ -9,7 +9,6 @@
 - compilation:
 
 ```bash
-cd ~/Downloads/
 tar jxvf mlrpt-1.1.tar.bz2
 cd mlrpt-1.1
 ./autogen.sh
