@@ -1,5 +1,5 @@
 # METEOR-M2
-- **status: experimental**
+- **status: ok**
 - Location: `modules/meteor-m2/`
 
 ## How-to
