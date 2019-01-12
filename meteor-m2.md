@@ -5,7 +5,8 @@
 ## How-to
 
 - decoder webpage: http://5b4az.org/
-- tested for `mlrpt-1.1`, next versions: 1.2, 1.3 - I was unable to compile on my system (Debian like - tips needed)
+- tested for `mlrpt-1.1` and `mlrpt-1.4`
+- versions: 1.2, 1.3 - unable to compile on my system (Debian like - tips needed)
 - compilation:
 
 ```bash
