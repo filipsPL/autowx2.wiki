@@ -18,7 +18,8 @@ cd mlrpt-1.1
 make -j4
 sudo make install
 ```
-- images will go to `/home/user/mlrpt/` - edit `/home/user/mlrpt/mlrptrc` for fine tuning
+- by default, images will go to `/home/user/mlrpt/` - edit `/home/user/mlrpt/mlrptrc` for fine tuning and defining the output directory
+- copy `modules/meteor-m2/meteor.conf.example` to `modules/meteor-m2/meteor.conf` and edit this file. Edit variable `rawImageDir` to point to the same directory as in `mlrptrc` file (eg. to `/home/user/mlrpt/`)
 
 - `autowx2_conf.py` entry:
 
